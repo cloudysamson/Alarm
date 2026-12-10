@@ -92,6 +92,14 @@ h1::after{content:" \1F384"}
 #info:hover{background:var(--lime);color:#000}
 .card ul{text-align:left;padding-left:22px;margin:0 0 12px;line-height:1.5}
 .card li{margin-bottom:6px}
+.basement{margin-top:18px;background:#1c1c1c;border:1px solid #3a3a3a;border-radius:22px;padding:18px;text-align:left}
+.basement .bh{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin-bottom:12px;text-transform:uppercase}
+.basement .bh.red{color:#e53935}
+.basement p{font-size:16px;margin:0 0 10px}
+.basement .mut{color:#9a9a9a;font-size:14px}
+.basement hr{border:0;border-top:1px solid #3a3a3a;margin:14px 0}
+.bbtn{width:100%;border:0;border-radius:99px;padding:12px;font:700 15px "Trebuchet MS",system-ui,sans-serif;background:#f2f2f2;color:#000;cursor:pointer;margin-top:6px}
+.bbtn.outline{background:transparent;color:#fff;border:2px solid #555}
 </style>
 </head>
 <body>
@@ -141,7 +149,7 @@ const CONTENT = {
 21:{title:"The Siyeon Appreciation Society 🐹💚",text:"ATTENTION, ATTENTION! Today’s door is dedicated to someone very important.\nSIYEON!\nSince she’s your bias, I couldn’t possibly make a QWER Advent calendar without giving her another special moment.\nToday’s magnet and photocard are a little addition to your Siyeon collection.",mission:["Mini Mission: Certified Siyeon Enthusiast","List three reasons why Siyeon is your bias.\nThen attempt to choose your absolute favorite Siyeon moment. Good luck with that second part.\nThe Officially Unofficial Siyeon Appreciation Society approves this message."],video:["Bonus video","https://www.youtube.com/shorts/SVUCVZe9e_o"]},
 22:{title:"Two Days to Go! 🎄",text:"Can you believe we’re almost at Christmas already?!\nToday’s door brings you some more stickers and a photocard. Another little surprise before we reach the final two days!\nI hope opening these gifts has been as much fun for you as creating them has been for me. And trust me, I’ve saved some particularly special things for the end.",mission:["Mini Mission: The QWER Meme Factory","Choose your funniest QWER photo.\nNow give it the most ridiculous caption you can possibly think of.\nBonus points if the result makes absolutely no sense without context."],video:["Today’s soundtrack","https://youtu.be/-C6UVoWOdug?si=X6rJLR1i5CNfsYo_"]},
 23:{title:"The Sacred Siyeon Shrine 🐹🕯️",text:"Okay, listen.\nI know this might seem slightly ridiculous, but hear me out.\nEvery dedicated Siyeon fan deserves a proper shrine, right? RIGHT?!\nToday’s gift is your very own Siyeon appreciation shrine, dedicated to our beloved hamster queen!\nDisplay it proudly, admire it regularly, and give it the respect it deserves.\nIs this a little excessive? Maybe.\nAm I sorry? ABSOLUTELY NOT.",mission:["Mini Mission: The Grand Shrine Opening","It’s time for the official inauguration of your Siyeon shrine!\n1. Find the perfect place to display your shrine.\n2. Unveil it with an appropriately dramatic gesture.\n3. Officially declare: “All hail the hamster queen!”\n4. Spend at least ten seconds admiring Siyeon’s greatness.\n5. Congratulations! Your shrine is now officially open for worship. 🐹👑\nDisclaimer: This shrine is not guaranteed to improve your photocard pulls, but it may increase your daily happiness levels by approximately 900%."],video:["Today’s Short","https://youtube.com/shorts/kdSYMHBEf9w?si=vXc5SsGgX1jiUif2"],video2:["Today’s video","https://youtu.be/yv4TcLh563Y?is=YysYH6_BLZbGC4Yk"]},
-24:{title:"MERRY QWER-MAS! 🃏",text:"We’ve officially reached the final day!\nAnd I wanted to end this little adventure with something special.\nIntroducing... ALL IN FOR QWER!\nYour very own QWER-themed poker deck! Whether you’re bluffing your way to victory, going all in, or simply admiring the cards, I hope this game brings you lots of fun.",mission:["Final Mission: The Ultimate QWERkerface","Look at your favorite QWER photocard.\nNow try to maintain a completely serious poker face for ten seconds.\nNo smiling. No laughing. Absolutely no fangirling.\nIf you fail, congratulations. You’re a perfectly normal QWER fan!"],video:["Final Short","https://www.youtube.com/shorts/O_44CUsZW28"],after:"**Before we close the final door, there’s something I want to say.**\nIt’s kind of funny how four girls from South Korea can bring together two people who might otherwise never have crossed paths.\nWhat started as a random little idea turned into a project that I poured a surprising amount of time, creativity, love, and questionable amounts of sleep into. And despite the occasional chaos, I genuinely enjoyed making every little piece of it.\nBut beyond all the QWER content, silly games, little gifts and questionable jokes, I’m genuinely glad that we met and became friends. It’s pretty amazing how a shared love for a band can turn into an actual friendship, and I’m really grateful that it did.\nI wanted to give you something to look forward to each day, something that would make December a little brighter, even on the not-so-great days.\nI hope these past 24 days made you smile, gave you a few good laughs, and perhaps made you question my sanity once or twice. If they did, I’d consider this project a success.\nThank you for being on the receiving end of my slightly excessive creativity and for giving me a reason to make something like this in the first place.\nHere’s to more conversations, ridiculous jokes, questionable financial decisions involving QWER merchandise, and many more memories together.\nThe Advent Calendar may be over, but our friendship and the QWER chaos are far from it.\n**Merry Christmas, fellow BAWIGE!**\nUntil our next adventure:\n**Keep dreaming, even on cloudy days. After all, clear skies are worth waiting for.**\n🤍💗💙💚"}
+24:{title:"MERRY QWER-MAS! 🃏",text:"We’ve officially reached the final day!\nAnd I wanted to end this little adventure with something special.\nIntroducing... ALL IN FOR QWER!\nYour very own QWER-themed poker deck! Whether you’re bluffing your way to victory, going all in, or simply admiring the cards, I hope this game brings you lots of fun.",mission:["Final Mission: The Ultimate QWERkerface","Look at your favorite QWER photocard.\nNow try to maintain a completely serious poker face for ten seconds.\nNo smiling. No laughing. Absolutely no fangirling.\nIf you fail, congratulations. You’re a perfectly normal QWER fan!"],video:["Final Short","https://www.youtube.com/shorts/O_44CUsZW28"],after:"Before we close the final door, there’s something I want to say.\nWhen I first came up with the idea for this Advent Calendar, I definitely underestimated how much time, effort, glue and sleep it would cost me. But somewhere between the countless ideas, late nights and occasional creative disasters, it became something I genuinely loved working on.\nI wanted to create something special for you. Something that would give you a little reason to smile every day, make the good days even better and the not-so-great ones a little easier.\nAnd I hope I managed to do exactly that.\nI’m really glad to have you as a friend. I appreciate our conversations, our ridiculous jokes, our shared enthusiasm for QWER and all the random little things in between. Having someone to share these things with makes them so much more enjoyable.\nI hope you enjoyed discovering what was behind each door as much as I enjoyed putting everything together. And if you questioned my sanity at any point during these 24 days, rest assured that I did too.\nThank you for all the laughs, the conversations and the chaos. I hope there will be plenty more of all three in the future.\nHere’s to more questionable jokes, financially irresponsible QWER-related decisions, new adventures and memories that have yet to be made.\nI wish you a wonderful Christmas, some well-deserved time to relax, and a new year filled with happiness, exciting opportunities and things worth looking forward to.\nMerry Christmas, my friend!\n24 doors closed. Countless memories ahead.\nThis is not our final encore.\n🤍💗💙💚"}
 };
 const COLORS = ["#ffffff","#f47eb6","#1fb6f0","#b9d96c"];
 const I18N = {
@@ -206,7 +214,7 @@ function openDoor(n, el){
   }
   card.style.setProperty("--c", col);
   card.innerHTML = "<h2>" + n + " · " + esc(c.title || "") + "</h2>" + body + '<br><button class="btn" id="close">' + T().close + '</button>';
-  modal.classList.add("show");
+  cur = n; modal.classList.add("show");
   document.getElementById("close").onclick = closeModal;
   if (!opened[n]){
     opened[n] = 1;
@@ -214,9 +222,56 @@ function openDoor(n, el){
     render();
   }
 }
-function closeModal(){ modal.classList.remove("show"); card.innerHTML = ""; }
+let cur = 0;
+function closeModal(){ modal.classList.remove("show"); card.innerHTML = ""; const was = cur; cur = 0; if (was === 24) setTimeout(openStatement, 250); }
 modal.onclick = e => { if (e.target === modal) closeModal(); };
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+const STATEMENT = [
+  "Following 24 days of suspiciously Siyeon-oriented activities and excessive amounts of Siyeon propaganda, concerns have been raised regarding my loyalty to Chodan.",
+  "I would therefore like to officially clarify:",
+  "@LIST",
+  "The past 24 days were an act of friendship, not an act of betrayal. All Siyeon-related content was produced exclusively for the recipient\u2019s enjoyment and does not reflect any changes in my personal bias policy.",
+  "My loyalty to Chodan remains absolute, unconditional and non-negotiable. Any allegations of bias switching are categorically denied.",
+  "I am making this statement voluntarily and without any external pressure.",
+  "I am definitely not writing this from Chodan\u2019s basement.",
+  "The door is definitely not locked.",
+  "Chodan is definitely not standing behind me.",
+  "And my release is definitely not dependent on the publication of this statement.",
+  "I hope this clears up any misunderstandings and that I will be allowed to spend Christmas above ground.",
+  "Chodan yesterday. Chodan today. Chodan forever. \uD83E\uDD0D",
+  "@I:This statement has been reviewed, edited and approved by Chodan.",
+  "@I:P.S. Please send snacks. The basement is cold."
+];
+const BIAS = ["My bias was Chodan.", "My bias is Chodan.", "My bias will always be Chodan."];
+const LOCK = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="3"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+const SHIELD = '<svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="#e53935" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 3v7c0 6-4 10-9 12C7 22 3 18 3 12V5z"/><path d="M9 9l6 6M15 9l-6 6"/></svg>';
+function openStatement(){
+  card.style.setProperty("--c", "#f47eb6");
+  const body = STATEMENT.map(t => t === "@LIST" ? "<ul>" + BIAS.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" : t.startsWith("@I:") ? "<p><i>" + esc(t.slice(3)) + "</i></p>" : P(t)).join("");
+  card.innerHTML = "<h2>\uD83D\uDEA8 EMERGENCY STATEMENT REGARDING RECENT BIAS ALLEGATIONS</h2>" + body
+    + '<div class="basement" id="basement"></div><br><button class="btn" id="close">Close</button>';
+  const bx = document.getElementById("basement");
+  const first = () => {
+    bx.innerHTML = '<div class="bh">' + LOCK + ' BASEMENT RELEASE REQUEST</div>'
+      + "<p>The creator is currently unavailable due to an ongoing internal bias investigation.</p>"
+      + '<p class="mut">Detention facility: Chodan\u2019s basement</p><p class="mut">Scheduled release: Classified</p>'
+      + '<button class="bbtn" id="req">Request basement release</button>';
+    document.getElementById("req").onclick = denied;
+  };
+  const denied = () => {
+    bx.innerHTML = '<div class="bh red">' + SHIELD + ' REQUEST DENIED</div>'
+      + "<p>Chodan has reviewed your request and extended the creator\u2019s sentence until further notice.</p>"
+      + "<p><b>Reason:</b> 24 consecutive days of unauthorized Siyeon propaganda.</p>"
+      + "<p><b>Additional offence:</b> Association with a known Siyeon enthusiast (you).</p>"
+      + "<p>Appeals may be submitted in the form of Chodan photocards.</p><hr>"
+      + '<p class="mut">Thank you for your cooperation.</p><p class="mut">\u2014 Chodan\u2019s Basement Administration \uD83E\uDD0D</p>'
+      + '<button class="bbtn outline" id="acc">Accept the consequences</button>';
+    document.getElementById("acc").onclick = closeModal;
+  };
+  first();
+  modal.classList.add("show"); card.scrollTop = 0;
+  document.getElementById("close").onclick = closeModal;
+}
 const SIDE = ["Uncontrollable giggling and emotional breakdowns.","Increased levels of delulu.","Severe bias-wrecking incidents.","An unhealthy attachment to four Korean women.","Sudden urges to purchase photocards and albums.","Permanent deterioration of one\u2019s ability to act normal about QWER."];
 function openInfo(){
   card.style.setProperty("--c", "#f47eb6");
